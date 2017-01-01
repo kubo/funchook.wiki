@@ -8,8 +8,8 @@ I checked their documents and source code.
 | [Detours](https://github.com/Nukem9/detours) (Nukem)| HotPatch(*1) | Windows | x64, x86 | [GPLv3][] |
 | [Deviare In-Process](http://www.nektra.com/products/deviare-api-hook-windows/deviare-in-process/) | HotPatch(*1) | Windows | x64, x86 | Commercial and [GPLv3][] |
 | [diStormX](https://github.com/gdabah/distormx) | HotPatch(*1) | Windows | x64, x86 | [4-clause BSD][] |
-| [Duckhook](https://github.com/kubo/duckhook) | HotPatch(*1) | Windows, Linux, macOS | x64, x86 | [GPL with linking exception][] |
 | [EasyHook](https://github.com/EasyHook/EasyHook) | HotPatch(*1) | Windows | x64, x86, .Net | [MIT][] |
+| [Funchook](https://github.com/kubo/funchook) | HotPatch(*1) | Windows, Linux, macOS | x64, x86 | [GPL with linking exception][] |
 | [harpoon](https://github.com/jndok/harpoon) | HotPatch(*1) | macOS | x64, x86 | ? |
 | [madCodeHook](http://madcollection.madshi.net/) | ? | Windows | x64, x86 | Commercial |
 | [Mhook](http://codefromthe70s.org/mhook24.aspx) | HotPatch(*1) | Windows | x64, x86 | [MIT][] |
