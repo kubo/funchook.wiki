@@ -7,7 +7,7 @@ I checked their documents and source code.
 | [Detours Professional](https://www.microsoft.com/en-us/research/project/detours/) (Microsoft) | HotPatch(*1) | Windows | x64, x86, IA64, ARM(32 bit) | [Commercial][Detours Commercial] |
 | [Detours](https://github.com/Nukem9/detours) (Nukem)| HotPatch(*1) | Windows | x64, x86 | [GPLv3][] |
 | [Deviare In-Process](http://www.nektra.com/products/deviare-api-hook-windows/deviare-in-process/) | HotPatch(*1) | Windows | x64, x86 | Commercial and [GPLv3][] |
-| [diStormX](https://github.com/gdabah/distormx) | HotPatch(*1) | Windows | x64, x86 | [3-clause BSD][] |
+| [diStormX](https://github.com/gdabah/distormx) | HotPatch(*1) | Windows | x64, x86 | [4-clause BSD][] |
 | [EasyHook](https://github.com/EasyHook/EasyHook) | HotPatch(*1) | Windows | x64, x86, .Net | [MIT][] |
 | [Funchook](https://github.com/kubo/funchook) | HotPatch(*1) | Windows, Linux, macOS | x64, x86 | [GPL with linking exception](https://github.com/kubo/funchook/#user-content-license) |
 | [harpoon](https://github.com/jndok/harpoon) | HotPatch(*1) | macOS | x64, x86 | ? |
