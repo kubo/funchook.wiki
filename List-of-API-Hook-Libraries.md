@@ -5,7 +5,7 @@ I checked their documents and source code.
 | --- | --- | --- | --- | --- |
 | [Detours Express](https://www.microsoft.com/en-us/research/project/detours/) (Microsoft) | HotPatch(*1) | Windows | x86 only | no-fee for research, non-commercial, and non-production use |
 | [Detours Professional](https://www.microsoft.com/en-us/research/project/detours/) (Microsoft) | HotPatch(*1) | Windows | x64, x86, IA64, ARM(32 bit) | [Commercial][Detours Commercial] |
-| [Detours](https://github.com/Nukem9/detours) (Nukem)| HotPatch(*1) | Windows | x64, x86 | [GPLv3][] |
+| [Detours](https://github.com/Nukem9/detours) (Nukem)| HotPatch(*1) IATHook(*4) | Windows | x64, x86 | [GPLv3][] |
 | [Deviare In-Process](http://www.nektra.com/products/deviare-api-hook-windows/deviare-in-process/) | HotPatch(*1) | Windows | x64, x86 | Commercial and [GPLv3][] |
 | [diStormX](https://github.com/gdabah/distormx) | HotPatch(*1) | Windows | x64, x86 | [4-clause BSD][] |
 | [EasyHook](https://github.com/EasyHook/EasyHook) | HotPatch(*1) | Windows | x64, x86, .Net | [MIT][] |
