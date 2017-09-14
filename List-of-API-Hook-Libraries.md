@@ -34,4 +34,4 @@ Some tools don't check whether the trampoline code works well at the address dif
 [3-clause BSD]: https://en.wikipedia.org/wiki/BSD_licenses#3-clause_license_.28.22Revised_BSD_License.22.2C_.22New_BSD_License.22.2C_or_.22Modified_BSD_License.22.29
 [4-clause BSD]: https://en.wikipedia.org/wiki/BSD_licenses#4-clause_license_.28original_.22BSD_License.22.29
 [MIT]: https://en.wikipedia.org/wiki/MIT_License
-[COPL]: https://www.codeproject.com/info/cpol10.aspx
+[CPOL]: https://www.codeproject.com/info/cpol10.aspx
