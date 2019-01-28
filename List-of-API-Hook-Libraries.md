@@ -14,7 +14,7 @@ I checked their documents and source code.
 | [madCodeHook](http://madcollection.madshi.net/) | ? | Windows | x64, x86 | Commercial |
 | [Mhook](http://codefromthe70s.org/mhook24.aspx) | HotPatch(*1) | Windows | x64, x86 | [MIT][] |
 | [MinHook](https://github.com/TsudaKageyu/minhook) | HotPatch(*1) | Windows | x64, x86 | [2-clause BSD][] |
-| [PLT Hook](https://github.com/kubo/plthook) | IAT Hook(*4) | Windows, Linux, macOS, Solaris, FreeBSD | x64, x86 | [2-clause BSD][] |
+| [PLT Hook](https://github.com/kubo/plthook) | IAT Hook(*4) | Windows, Linux, macOS, Solaris, FreeBSD | x64, x86, arm, aarch64, powerpc, powerpc64le | [2-clause BSD][] |
 | [SubHook](https://github.com/Zeex/subhook) | HotPatch(*1 and *2) | Windows, Linux | x64, x86 | [2-clause BSD][] |
 | [urmem](https://github.com/urShadow/urmem) | HotPatch(*3) | Windows, Unixes | x86 | [MIT][] |
 
