@@ -4,8 +4,9 @@ I checked their documents and source code.
 | Name | Method | OS | Architecture | License |
 | --- | --- | --- | --- | --- |
 | [BoxedApp SDK](https://www.boxedapp.com/boxedappsdk/) | HotPatch(*1) | Windows | x64, x86 | Commercial |
+| [cpp-stub](https://github.com/coolxv/cpp-stub) | HotPatch(*2) | Windows, Unixes | x64, x86 | [MIT][] |
 | [Detours](https://www.microsoft.com/en-us/research/project/detours/) (Microsoft) | HotPatch(*1) | Windows | x64, x86, arm, arm64, IA64 | [MIT][] |
-| [Detours](https://github.com/Nukem9/detours) (Nukem)| HotPatch(*1) IATHook(*4) | Windows | x64, x86 | [GPLv3][] |
+| [Detours](https://github.com/Nukem9/detours) (Nukem)| HotPatch(*1) IATHook(*4) | Windows | x64, x86 | [MIT][] |
 | [DetoursNT](https://github.com/wbenny/DetoursNT) | HotPatch(*1) | Windows | x64, x86, arm, arm64 | [MIT][] |
 | [Deviare In-Process](http://www.nektra.com/products/deviare-api-hook-windows/deviare-in-process/) | HotPatch(*1) | Windows | x64, x86 | Commercial and [GPLv3][] |
 | [diStormX](https://github.com/gdabah/distormx) | HotPatch(*1) | Windows | x64, x86 | [4-clause BSD][] |
@@ -29,7 +30,6 @@ Some tools don't check whether the trampoline code works well at the address dif
 
 *4 hook by IAT(Import Address Table)/PLT(Procedure Linkage Table) patching
 
-[Detours Commercial]: https://www.microsoftstore.com/store/msusa/en_US/pdp/Microsoft-Research-Detours-v3-Professional/productID.253663300
 [GPLv3]: https://www.gnu.org/licenses/gpl-3.0.html
 [2-clause BSD]: https://en.wikipedia.org/wiki/BSD_licenses#2-clause_license_.28.22Simplified_BSD_License.22_or_.22FreeBSD_License.22.29
 [3-clause BSD]: https://en.wikipedia.org/wiki/BSD_licenses#3-clause_license_.28.22Revised_BSD_License.22.2C_.22New_BSD_License.22.2C_or_.22Modified_BSD_License.22.29
