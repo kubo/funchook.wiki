@@ -3,8 +3,10 @@ I checked their documents and source code.
 
 | Name | Method | OS | Architecture | License |
 | --- | --- | --- | --- | --- |
+| [BoxedApp SDK](https://www.boxedapp.com/boxedappsdk/) | HotPatch(*1) | Windows | x64, x86 | Commercial |
 | [Detours](https://www.microsoft.com/en-us/research/project/detours/) (Microsoft) | HotPatch(*1) | Windows | x64, x86, arm, arm64, IA64 | [MIT][] |
 | [Detours](https://github.com/Nukem9/detours) (Nukem)| HotPatch(*1) IATHook(*4) | Windows | x64, x86 | [GPLv3][] |
+| [DetoursNT](https://github.com/wbenny/DetoursNT) | HotPatch(*1) | Windows | x64, x86, arm, arm64 | [MIT][] |
 | [Deviare In-Process](http://www.nektra.com/products/deviare-api-hook-windows/deviare-in-process/) | HotPatch(*1) | Windows | x64, x86 | Commercial and [GPLv3][] |
 | [diStormX](https://github.com/gdabah/distormx) | HotPatch(*1) | Windows | x64, x86 | [4-clause BSD][] |
 | [EasyHook](https://github.com/EasyHook/EasyHook) | HotPatch(*1) | Windows | x64, x86, .Net | [MIT][] |
