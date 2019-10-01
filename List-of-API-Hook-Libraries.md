@@ -12,6 +12,7 @@ I checked their documents and source code.
 | [diStormX](https://github.com/gdabah/distormx) | HotPatch(*1) | Windows | x64, x86 | [4-clause BSD][] |
 | [EasyHook](https://github.com/EasyHook/EasyHook) | HotPatch(*1) | Windows | x64, x86, .Net | [MIT][] |
 | [ELF-Hook](https://github.com/shoumikhin/ELF-Hook) | IATHook(*4) | Unixes? | any? | [CPOL][] |
+| [ELFspy](https://github.com/mollismerx/elfspy) | IATHook(*4) | Linux | x64, x86? | [GPLv2][] |
 | [Funchook](https://github.com/kubo/funchook) | HotPatch(*1) | Windows, Linux, macOS | x64, x86 | [GPL with linking exception](https://github.com/kubo/funchook/#user-content-license) |
 | [harpoon](https://github.com/jndok/harpoon) | HotPatch(*1) | macOS | x64, x86 | ? |
 | [madCodeHook](http://madcollection.madshi.net/) | ? | Windows | x64, x86 | Commercial |
@@ -31,6 +32,7 @@ Some tools don't check whether the trampoline code works well at the address dif
 *4 hook by IAT(Import Address Table)/PLT(Procedure Linkage Table) patching
 
 [GPLv3]: https://www.gnu.org/licenses/gpl-3.0.html
+[GPLv2]: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 [2-clause BSD]: https://en.wikipedia.org/wiki/BSD_licenses#2-clause_license_.28.22Simplified_BSD_License.22_or_.22FreeBSD_License.22.29
 [3-clause BSD]: https://en.wikipedia.org/wiki/BSD_licenses#3-clause_license_.28.22Revised_BSD_License.22.2C_.22New_BSD_License.22.2C_or_.22Modified_BSD_License.22.29
 [4-clause BSD]: https://en.wikipedia.org/wiki/BSD_licenses#4-clause_license_.28original_.22BSD_License.22.29
