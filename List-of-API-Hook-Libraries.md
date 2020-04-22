@@ -13,7 +13,7 @@ I checked their documents and source code.
 | [EasyHook](https://github.com/EasyHook/EasyHook) | ![stars](https://img.shields.io/github/stars/EasyHook/EasyHook?label=)| HotPatch(*1) | Windows | x64, x86, .Net | [MIT][] |
 | [ELF-Hook](https://github.com/shoumikhin/ELF-Hook) | ![stars](https://img.shields.io/github/stars/shoumikhin/ELF-Hook?label=)| IATHook(*4) | Unixes? | any? | [CPOL][] |
 | [ELFspy](https://github.com/mollismerx/elfspy) | ![stars](https://img.shields.io/github/stars/mollismerx/elfspy?label=)| IATHook(*4) | Linux | x64, x86? | [GPLv2][] |
-| [Funchook](https://github.com/kubo/funchook) | ![stars](https://img.shields.io/github/stars/kubo/funchook?label=)| HotPatch(*1) | Windows, Linux, macOS | x64, x86 | [GPL with linking exception](https://github.com/kubo/funchook/#user-content-license) |
+| [Funchook](https://github.com/kubo/funchook) | ![stars](https://img.shields.io/github/stars/kubo/funchook?label=)| HotPatch(*1) | Windows, Linux, macOS | x64, x86, arm64 | [GPL with linking exception](https://github.com/kubo/funchook/#user-content-license) |
 | [harpoon](https://github.com/jndok/harpoon) | ![stars](https://img.shields.io/github/stars/jndok/harpoon?label=)| HotPatch(*1) | macOS | x64, x86 | ? |
 | [madCodeHook](http://madcollection.madshi.net/) | &nbsp; | ? | Windows | x64, x86 | Commercial |
 | [Mhook](https://github.com/apriorit/mhook)  | ![stars](https://img.shields.io/github/stars/apriorit/mhook?label=)| HotPatch(*1) | Windows | x64, x86 | [MIT][] |
